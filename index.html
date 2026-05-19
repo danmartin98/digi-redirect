@@ -105,39 +105,7 @@
       This page is no longer active. You can find the latest version of Digi at our new site.
     </p>
     <a class="new-link" href="https://dailydigi.io">Visit dailydigi.io</a>
-    <div class="countdown-wrap">
-      Redirecting in <span id="seconds">10</span> seconds...
-    </div>
-    <div class="progress-bar-bg">
-      <div class="progress-bar" id="bar"></div>
-    </div>
   </div>
 
-  <script>
-    const TOTAL = 10;
-    const destination = 'https://dailydigi.io';
-    let remaining = TOTAL;
-
-    const secEl = document.getElementById('seconds');
-    const bar = document.getElementById('bar');
-
-    function tick() {
-      remaining--;
-      secEl.textContent = remaining;
-      bar.style.width = ((remaining / TOTAL) * 100) + '%';
-      if (remaining <= 0) {
-        window.location.href = destination;
-      } else {
-        setTimeout(tick, 1000);
-      }
-    }
-
-    setTimeout(() => {
-      bar.style.width = ((( TOTAL - 1) / TOTAL) * 100) + '%';
-      secEl.textContent = TOTAL - 1;
-      remaining = TOTAL - 1;
-      setTimeout(tick, 1000);
-    }, 1000);
-  </script>
 </body>
 </html>
